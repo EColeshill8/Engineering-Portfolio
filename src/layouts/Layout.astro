@@ -54,5 +54,9 @@ const nav = [{label:'Home', path:'', key:'home'}, {label:'Projects', path:'proje
     </dialog>
     <noscript><style>.filter-bar,.model-launch,.video-launch,.menu-toggle{display:none!important}.site-nav{display:flex!important}</style></noscript>
     <script>import '../scripts/client';</script>
+    <!-- Cloudflare Web Analytics: public site token; omitted by the dev server. -->
+    {import.meta.env.PROD && (
+      <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"4aff50b513fa420a8f3c53ccab293892"}'></script>
+    )}
   </body>
 </html>

@@ -48,6 +48,12 @@ Preview the production build at the Local URL printed by the last command. `dist
 
 Use `href()` from `site.ts` for internal URLs so pages work at both a custom domain and a GitHub repository subpath. Cards and project pages share the same data. When adding a project, provide a unique slug and a related-project list; extend the artifact verifier's expected project count if the collection size changes.
 
+## Traffic analytics
+
+Cloudflare Web Analytics is installed once in `src/layouts/Layout.astro` and included on every page in production builds. The development server omits it; a preview of the production build includes it. Its site token is a public identifier, not an account credential.
+
+View traffic in the Cloudflare account's **Web Analytics** dashboard for `eliascoleshill.ca`. Analytics uses the manually installed script, so it does not require changing Porkbun nameservers or GitHub Pages hosting. Collection begins after deployment; historical traffic is not recovered, and browser blockers can prevent some visits from being counted.
+
 ## Media preparation
 
 Normal build/run commands do not need Python, STEP originals or a CAD application. The optimized media, models and PDF are already present.
